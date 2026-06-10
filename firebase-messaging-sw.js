@@ -1,5 +1,5 @@
-importScripts('https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js');
-importScripts('https://www.gstatic.com/firebasejs/9.23.0/firebase-messaging-compat.js');
+importScripts('https://cdn.jsdelivr.net/npm/firebase@9.23.0/firebase-app-compat.js');
+importScripts('https://cdn.jsdelivr.net/npm/firebase@9.23.0/firebase-messaging-compat.js');
 
 firebase.initializeApp({ messagingSenderId: '737823114216' });
 const messaging = firebase.messaging();
